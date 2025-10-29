@@ -1,0 +1,15 @@
+[0] Config.pm:308> INFO - This is Biber 2.21 (beta)
+[0] Config.pm:311> INFO - Logfile is 'thesis.blg'
+[42] biber:340> INFO - === Tue Oct 14, 2025, 19:43:32
+[52] Biber.pm:420> INFO - Reading 'thesis.bcf'
+[91] Biber.pm:994> INFO - Found 3 citekeys in bib section 0
+[104] Biber.pm:4463> INFO - Processing section 0
+[112] Biber.pm:4654> INFO - Looking for bibtex file 'references.bib' for section 0
+[113] bibtex.pm:1713> INFO - LaTeX decoding ...
+[115] bibtex.pm:1519> INFO - Found BibTeX data source 'references.bib'
+[151] UCollate.pm:68> INFO - Overriding locale 'id-ID' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[151] UCollate.pm:68> INFO - Overriding locale 'id-ID' defaults 'variable = shifted' with 'variable = non-ignorable'
+[151] Biber.pm:4283> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'id-ID'
+[151] Biber.pm:4289> INFO - No sort tailoring available for locale 'id-ID'
+[157] bbl.pm:676> INFO - Writing 'thesis.bbl' with encoding 'UTF-8'
+[158] bbl.pm:779> INFO - Output to thesis.bbl

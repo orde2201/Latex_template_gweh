@@ -1,0 +1,183 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated as
+% required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+\datalist[entry]{none/global//global/global/global}
+  \entry{steamlanguages2025}{misc}{}{}
+    \name{author}{1}{}{%
+      {{hash=IL}{%
+         family={IT},
+         familyi={I\bibinitperiod},
+         given={Logrus},
+         giveni={L\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{IL1}
+    \strng{fullhash}{IL1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{Available at:
+  \url{https://games.logrusit.com/en/news/the-most-popular-languages-on-steam/}}
+    \field{note}{Accessed: 14 October 2025}
+    \field{title}{The Most Popular Languages on Steam in 2025}
+    \field{year}{2025}
+  \endentry
+
+  \entry{efepi2024}{report}{}{}
+    \name{author}{1}{}{%
+      {{hash=FEE}{%
+         family={First},
+         familyi={F\bibinitperiod},
+         given={EF\bibnamedelima Education},
+         giveni={E\bibinitperiod\bibinitdelim E\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{FEE1}
+    \strng{fullhash}{FEE1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{howpublished}{Available at:
+  \url{https://www.ef.com/assetscdn/WIBIwq6RdJvcD9bc8RMd/cefcom-epi-site/reports/2024/ef-epi-2024-english.pdf}}
+    \field{note}{Accessed: 14 October 2025}
+    \field{title}{EF English Proficiency Index 2024}
+    \list{institution}{1}{%
+      {EF Education First}%
+    }
+    \field{type}{techreport}
+    \field{year}{2024}
+  \endentry
+
+  \entry{biro2023ocr}{article}{}{}
+    \name{author}{3}{}{%
+      {{hash=BI}{%
+         family={Biro},
+         familyi={B\bibinitperiod},
+         given={István},
+         giveni={I\bibinitperiod},
+      }}%
+      {{hash=SM}{%
+         family={Szilágyi},
+         familyi={S\bibinitperiod},
+         given={Márton},
+         giveni={M\bibinitperiod},
+      }}%
+      {{hash=ST}{%
+         family={Szilágyi},
+         familyi={S\bibinitperiod},
+         given={Tamás},
+         giveni={T\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {MDPI}%
+    }
+    \strng{namehash}{BI+1}
+    \strng{fullhash}{BISMST1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.3390/app132113107
+    \endverb
+    \field{number}{21}
+    \field{pages}{13107}
+    \field{title}{Optimal Training Dataset Preparation for {AI}-Supported
+  Multilanguage Real-Time {OCR}s Using Visual Methods}
+    \verb{url}
+    \verb https://www.mdpi.com/2076-3417/13/21/13107
+    \endverb
+    \field{volume}{13}
+    \field{journaltitle}{Applied Sciences}
+    \field{year}{2023}
+  \endentry
+
+  \entry{honda2023contextaware}{article}{}{}
+    \name{author}{3}{}{%
+      {{hash=HT}{%
+         family={Honda},
+         familyi={H\bibinitperiod},
+         given={Takumi},
+         giveni={T\bibinitperiod},
+      }}%
+      {{hash=FP}{%
+         family={Fernandes},
+         familyi={F\bibinitperiod},
+         given={Patrick},
+         giveni={P\bibinitperiod},
+      }}%
+      {{hash=ZC}{%
+         family={Zerva},
+         familyi={Z\bibinitperiod},
+         given={Chrysoula},
+         giveni={C\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{HT+1}
+    \strng{fullhash}{HTFPZC1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Context-Aware Neural Machine Translation for English-Japanese
+  Business Scene Dialogues}
+    \verb{url}
+    \verb https://arxiv.org/abs/2307.04589
+    \endverb
+    \field{journaltitle}{arXiv preprint arXiv:2307.04589}
+    \field{year}{2023}
+  \endentry
+
+  \entry{sung2024llmtranslation}{inproceedings}{}{}
+    \name{author}{4}{}{%
+      {{hash=SJ}{%
+         family={Sung},
+         familyi={S\bibinitperiod},
+         given={Jaeyoung},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=PJ}{%
+         family={Park},
+         familyi={P\bibinitperiod},
+         given={Jisu},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=CS}{%
+         family={Choi},
+         familyi={C\bibinitperiod},
+         given={Seunghyun},
+         giveni={S\bibinitperiod},
+      }}%
+      {{hash=LJH}{%
+         family={Lee},
+         familyi={L\bibinitperiod},
+         given={Jong-Hoon},
+         giveni={J\bibinithyphendelim H\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{SJ+1}
+    \strng{fullhash}{SJPJCSLJH1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{booktitle}{Proceedings of the 8th Conference on Machine Translation
+  (WMT 2024), {ACL} Workshop}
+    \field{pages}{350\bibrangedash 359}
+    \field{title}{Context-Aware {LLM} Translation System Using Conversation
+  Summarization and Dialogue History}
+    \verb{url}
+    \verb https://aclanthology.org/2024.wmt-1.34
+    \endverb
+    \field{year}{2024}
+  \endentry
+\enddatalist
+\endinput

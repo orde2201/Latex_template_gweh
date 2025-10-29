@@ -1,0 +1,69 @@
+\newpage
+\chapter{PENDAHULUAN} \label{Bab I}
+
+\section{Latar Belakang} \label{I.Latar Belakang}
+Bermain game merupakan salah satu bentuk hiburan yang digemari oleh berbagai kalangan masyarakat. Berdasarkan data yang dirilis oleh platform distribusi game \textit{Steam} dan dipublikasikan melalui situs Logrus IT, pada September 2025 bahasa yang paling banyak digunakan dalam game yang terdaftar di \textit{Steam} adalah bahasa Inggris dengan persentase sebesar 36,17\% \cite{steamlanguages2025}. Hal ini menunjukkan bahwa bahasa Inggris mendominasi dalam industri permainan digital, baik dari segi antarmuka maupun dialog di dalam game.
+
+Di Indonesia sendiri, kemampuan berbahasa Inggris masyarakat secara umum masih tergolong rendah. Berdasarkan data \textit{EF English Proficiency Index} (EF EPI) tahun 2024, Indonesia menempati peringkat ke-80 dari 116 negara dalam hal kemampuan berbahasa Inggris \cite{efepi2024}. Kondisi ini menunjukkan bahwa sebagian besar masyarakat Indonesia masih mengalami kesulitan dalam memahami konten berbahasa Inggris, termasuk dalam konteks hiburan digital seperti video game. Akibatnya, banyak pemain mengalami hambatan dalam menikmati alur cerita dan memahami instruksi permainan yang umumnya disajikan dalam bahasa asing. Oleh karena itu, diperlukan suatu sistem penerjemahan yang mampu membantu pengguna dalam memahami teks dan dialog di dalam game secara lebih mudah, akurat, dan kontekstual.
+
+Teknologi \textit{Optical Character Recognition} (OCR) dapat digunakan untuk mengenali dan mengekstraksi teks dari tampilan visual game tanpa perlu memodifikasi berkas permainan. OCR bekerja dengan menganalisis pola piksel pada gambar dan mengonversinya menjadi data teks yang dapat diproses oleh komputer. Namun, hasil OCR hanya berupa teks mentah yang belum memiliki makna linguistik.
+
+Untuk itu, diperlukan integrasi dengan model kecerdasan buatan yang mampu menerjemahkan teks tersebut secara kontekstual. Salah satu model yang sesuai untuk tugas ini adalah MarianMT, yaitu model penerjemahan berbasis \textit{Neural Machine Translation} (NMT) yang menggunakan arsitektur \textit{Transformer}. MarianMT dilatih dengan pasangan teks paralel antarbahasa dan mampu mempertahankan konteks semantik serta gaya bahasa dalam proses penerjemahan.
+
+Berdasarkan masalah tersebut, penelitian ini berfokus untuk mengembangkan dan mengevaluasi sebuah model yang dapat melakukan penerjemahan dialog pada game tanpa kehilangan konteks dengan metode \textit{Optical Character Recognition} (OCR) yang digabungkan dengan model kecerdasan buatan MarianMT.
+
+Berbeda dengan penelitian Biro \textit{et al.} (2023) yang berfokus pada optimalisasi \textit{dataset} OCR tanpa mempertimbangkan konteks semantik \cite{biro2023ocr}, penelitian ini tidak hanya mengekstraksi teks dari \textit{visual novel}, tetapi juga menerjemahkannya secara kontekstual menggunakan model kecerdasan buatan. Selain itu, jika penelitian Honda \textit{et al.} (2023) dan Sung \textit{et al.} (2024) masih terbatas pada penerjemahan teks percakapan formal dan tidak terintegrasi dengan media visual \cite{honda2023contextaware, sung2024llmtranslation}, penelitian ini menawarkan pendekatan baru dengan menggabungkan \textit{Optical Character Recognition} (OCR) dan model penerjemahan MarianMT dalam satu sistem terpadu. Sistem ini dirancang untuk menerjemahkan teks dari tampilan game secara \textit{real-time}, dengan mempertahankan konteks dan gaya bahasa karakter, sehingga mampu memberikan hasil terjemahan yang lebih alami serta efisien untuk lingkungan permainan digital seperti \textit{visual novel}.
+
+\section{Rumusan Masalah} \label{I.Rumusan Masalah}
+Berdasarkan latar belakang di atas, rumusan masalah dalam penelitian ini adalah sebagai berikut:
+
+\begin{enumerate}[noitemsep]
+  \item Bagaimana menerapkan metode \textit{Optical Character Recognition} (OCR) untuk mengekstraksi teks dari \textit{visual novel} secara \textit{real-time} tanpa perlu memodifikasi berkas permainan agar menjaga integritas game? 
+  \item Bagaimana model kecerdasan buatan (AI) dapat digunakan untuk menerjemahkan teks hasil OCR agar tetap mempertahankan konteks dan gaya bahasa karakter dalam \textit{visual novel}?
+  \item Bagaimana performa sistem penerjemahan \textit{real-time} dari bahasa Inggris ke bahasa Indonesia yang diukur melalui kualitas terjemahan (BLEU score), dan kecepatan pemrosesan \textit{real-time}?
+	\item Apa saja tantangan dan keterbatasan dalam implementasi sistem penerjemahan visual novel berbasis OCR dan AI, serta bagaimana strategi untuk mengatasinya ?.
+\end{enumerate}
+
+\section{Tujuan Penelitian} \label{I.Tujuan}
+Berdasarkan rumusan masalah yang telah dijelaskan sebelumnya, tujuan dari penelitian ini adalah sebagai berikut:
+\begin{enumerate}[noitemsep]
+  \item Menerapkan metode \textit{Optical Character Recognition} (OCR) yang mampu mengekstraksi teks dari tampilan \textit{visual novel} secara \textit{real-time} tanpa mengubah berkas asli permainan dengan tingkat akurasi minimal 90\%.
+  \item Mengimplementasikan model kecerdasan buatan MarianMT untuk menerjemahkan teks hasil ekstraksi OCR dengan menjaga akurasi konteks dan kekhasan gaya bahasa dari setiap karakter.
+	\item Mengevaluasi performa sistem terintegrasi yang menggabungkan fungsionalitas OCR dan model AI penerjemah untuk menghasilkan terjemahan dari bahasa Inggris ke bahasa Indonesia secara \textit{real-time} .
+	\item Mengidentifikasi dan menganalisis tantangan teknis dalam implementasi sistem serta merumuskan rekomendasi untuk pengembangan lebih lanjut.
+\end{enumerate}
+
+\section{Batasan Masalah} \label{I.Batasan}
+Agar penelitian ini memiliki fokus yang jelas dan dapat dilaksanakan secara terukur, maka batasan masalah dalam penelitian ini adalah sebagai berikut:
+\begin{enumerate}[noitemsep]
+  \item Sistem yang dikembangkan hanya akan diuji pada platform PC dengan sistem operasi Linux (Karnel 6.12.44) dengan spesifikasi minimum RAM 8GB dan menggunakan \textit{Integrated GPU} yaitu Intel Iris Xe.
+  \item Model penerjemahan difokuskan secara spesifik untuk menerjemahkan bahasa Inggris sebagai bahasa sumber dan bahasa Indonesia sebagai bahasa target.
+  \item Penelitian ini secara khusus menggunakan model MarianMT sebagai inti dari sistem penerjemahan kontekstual dan tidak melakukan perbandingan dengan model AI penerjemahan lainnya.
+  \item Sistem OCR dioptimalkan untuk mendeteksi dan mengekstraksi teks yang terdapat dalam kotak dialog (\textit{dialog box}) pada game berjenis \textit{visual novel} dan tidak dirancang untuk menerjemahkan teks pada elemen antarmuka lainnya (seperti menu, tombol, atau status).
+  \item Pengujian sistem hanya dilakukan pada 5 judul game bergenre \textit{visual novel} yang memiliki tampilan teks dan antarmuka yang seragam.
+\end{enumerate}
+
+\section{Manfaat Penelitian} \label{I.Manfaat}
+Pelaksanaan penelitian ini diharapkan memberikan berbagai manfaat nyata setelah tugas akhir selesai dilakukan, baik bagi penulis, Institut Teknologi Sumatera (ITERA), maupun mahasiswa ITERA, sebagai berikut:
+
+\subsection{Bagi Penulis} \label{Bagi Penulis}
+\begin{enumerate}[noitemsep]
+  \item Penulis mendapatkan pengetahuan langsung dari hasil observasi terhadap integrasi antara metode \textit{Optical Character Recognition} (OCR) dan model kecerdasan buatan MarianMT.
+  \item Melalui penelitian ini, penulis memperkuat kompetensi dalam hal profesionalitas di bidang pengembangan model kecerdasan buatan terapan.
+\end{enumerate}
+
+\subsection{Bagi Akademik} \label{Bagi Akademik}
+\begin{enumerate}[noitemsep]
+  \item Menambah referensi penelitian di bidang penerjemahan otomatis berbasis AI pada konteks multimedia.
+\end{enumerate}
+
+\subsection{Bagi Masyarakat} \label{Bagi Masyarakat}
+\begin{enumerate}[noitemsep]
+  \item Masyarakat, khususnya pemain game yang kesulitan memahami dialog berbahasa Inggris, dapat terbantu dengan sistem penerjemah ini sehingga dapat meningkatkan pengalaman bermain.
+\end{enumerate}
+
+\subsection{Bagi Mahasiswa} \label{Bagi Mahasiswa}
+\begin{enumerate}[noitemsep]
+  \item Hasil penelitian ini dapat menjadi acuan bagi mahasiswa yang tertarik terhadap bidang ini atau ingin melanjutkan penelitian, misalnya dengan mengembangkan perangkat lunak antarmuka grafis (\textit{Graphical User Interface} / GUI) untuk model ini.
+\end{enumerate}
+

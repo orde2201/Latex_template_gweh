@@ -1,0 +1,2300 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024/nixos.org) (preloaded format=pdflatex 1980.1.1)  14 OCT 2025 19:43
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**thesis.tex
+(./thesis.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/base/report.cls
+Document Class: report 2024/06/29 v1.4n Standard LaTeX document class
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/base/size12.clo
+File: size12.clo 2024/06/29 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count196
+\c@chapter=\count197
+\c@section=\count198
+\c@subsection=\count199
+\c@subsubsection=\count266
+\c@paragraph=\count267
+\c@subparagraph=\count268
+\c@figure=\count269
+\c@table=\count270
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen141
+) (./config/config.sty
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/base/inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks17
+\inpenc@posthook=\toks18
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/caption/subcaption.sty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/caption/caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/caption/caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks19
+)
+\caption@tempdima=\dimen142
+\captionmargin=\dimen143
+\caption@leftmargin=\dimen144
+\caption@rightmargin=\dimen145
+\caption@width=\dimen146
+\caption@indent=\dimen147
+\caption@parindent=\dimen148
+\caption@hangindent=\dimen149
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count271
+\c@continuedfloat=\count272
+)
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count273
+Package caption Info: New subtype `subtable' on input line 238.
+\c@subtable=\count274
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2024/04/13 v1.2c Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen150
+\Gin@req@width=\dimen151
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/titling/titling.sty
+Package: titling 2009/09/04 v2.1d maketitle typesetting
+\thanksmarkwidth=\skip51
+\thanksmargin=\skip52
+\droptitle=\skip53
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/blindtext/blindtext.sty
+Package: blindtext 2012/01/06 V2.0 blindtext-Package
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/tools/xspace.sty
+Package: xspace 2014/10/28 v1.13 Space after command names (DPC,MH)
+)
+\c@blindtext=\count275
+\c@Blindtext=\count276
+\c@blind@countparstart=\count277
+\blind@countxx=\count278
+\blindtext@numBlindtext=\count279
+\blind@countyy=\count280
+\c@blindlist=\count281
+\c@blindlistlevel=\count282
+\c@blindlist@level=\count283
+\blind@listitem=\count284
+\c@blind@listcount=\count285
+\c@blind@levelcount=\count286
+\blind@mathformula=\count287
+\blind@Mathformula=\count288
+\c@blind@randomcount=\count289
+\c@blind@randommax=\count290
+\c@blind@pangramcount=\count291
+\c@blind@pangrammax=\count292
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/sectsty/sectsty.sty
+Package: sectsty 2002/02/25 v2.0.2 Commands to change all sectional heading sty
+les
+
+
+LaTeX Warning: Command \underbar  has changed.
+               Check if current package is valid.
+
+
+LaTeX Warning: Command \underline  has changed.
+               Check if current package is valid.
+
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/chngcntr/chngcntr.sty
+Package: chngcntr 2018/04/09 v1.1a change counter resetting
+Package chngcntr Info: \counterwithout already defined.
+(chngcntr)             Quitting chngcntr on input line 21.
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/02/11 v2.5l e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count293
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/tools/array.sty
+Package: array 2024/10/17 v2.6g Tabular extension package (FMi)
+\col@sep=\dimen152
+\ar@mcellbox=\box52
+\extrarowheight=\dimen153
+\NC@list=\toks20
+\extratabsurround=\skip54
+\backup@length=\skip55
+\ar@cellbox=\box53
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count294
+\float@exts=\toks21
+\float@box=\box54
+\@float@everytoks=\toks22
+\@floatcapt=\box55
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/tools/longtable.sty
+Package: longtable 2024-10-27 v4.22 Multi-page Table package (DPC)
+\LTleft=\skip56
+\LTright=\skip57
+\LTpre=\skip58
+\LTpost=\skip59
+\LTchunksize=\count295
+\LTcapwidth=\dimen154
+\LT@head=\box56
+\LT@firsthead=\box57
+\LT@foot=\box58
+\LT@lastfoot=\box59
+\LT@gbox=\box60
+\LT@cols=\count296
+\LT@rows=\count297
+\c@LT@tables=\count298
+\c@LT@chunks=\count299
+\LT@p@ftn=\toks23
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2024/11/05 v2.17t AMS math features
+\@mathmargin=\skip60
+
+For additional information on amsmath, use the `?' option.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/amsmath/amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks24
+\ex@=\dimen155
+))
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen156
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count300
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count301
+\leftroot@=\count302
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count303
+\DOTSCASE@=\count304
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box61
+\strutbox@=\box62
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen157
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count305
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count306
+\dotsspace@=\muskip17
+\c@parentequation=\count307
+\dspbrk@lvl=\count308
+\tag@help=\toks25
+\row@=\count309
+\column@=\count310
+\maxfields@=\count311
+\andhelp@=\toks26
+\eqnshift@=\dimen158
+\alignsep@=\dimen159
+\tagshift@=\dimen160
+\tagwidth@=\dimen161
+\totwidth@=\dimen162
+\lineht@=\dimen163
+\@envbody=\toks27
+\multlinegap=\skip61
+\multlinetaggap=\skip62
+\mathdisplay@stack=\toks28
+LaTeX Info: Redefining \[ on input line 2953.
+LaTeX Info: Redefining \] on input line 2954.
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/enumitem/enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip63
+\enit@outerparindent=\dimen164
+\enit@toks=\toks29
+\enit@inbox=\box63
+\enit@count@id=\count312
+\enitdp@description=\count313
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2024-11-05 v7.01l Hypertext links for LaTeX
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pdfescape/pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+))
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/hycolor/hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/hyperref/nameref.sty
+Package: nameref 2023-11-26 v2.56 Cross-referencing by name of section
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/refcount/refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/gettitlestring/gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count314
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/stringenc/stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen165
+\Hy@linkcounter=\count315
+\Hy@pagecounter=\count316
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2024-11-05 v7.01l Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/intcalc/intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count317
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/hyperref/puenc.def
+File: puenc.def 2024-11-05 v7.01l Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Option `final' set `true' on input line 4040.
+Package hyperref Info: Option `bookmarks' set `true' on input line 4040.
+Package hyperref Info: Hyper figures OFF on input line 4157.
+Package hyperref Info: Link nesting OFF on input line 4162.
+Package hyperref Info: Hyper index ON on input line 4165.
+Package hyperref Info: Plain pages OFF on input line 4172.
+Package hyperref Info: Backreferencing OFF on input line 4177.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4424.
+\c@Hy@tempcnt=\count318
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/url/url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4763.
+\XeTeXLinkMargin=\dimen166
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/bitset/bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/bigintcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count319
+\Field@Width=\dimen167
+\Fld@charsize=\dimen168
+Package hyperref Info: Hyper figures OFF on input line 6042.
+Package hyperref Info: Link nesting OFF on input line 6047.
+Package hyperref Info: Hyper index ON on input line 6050.
+Package hyperref Info: backreferencing OFF on input line 6057.
+Package hyperref Info: Link coloring OFF on input line 6062.
+Package hyperref Info: Link coloring with OCG OFF on input line 6067.
+Package hyperref Info: PDF/A mode OFF on input line 6072.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/base/atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+\Hy@abspage=\count320
+\c@Item=\count321
+\c@Hfootnote=\count322
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/hyperref/hpdftex.def
+File: hpdftex.def 2024-11-05 v7.01l Hyperref driver for pdfTeX
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/base/atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
+kage
+with kernel methods
+)
+\Fld@listcount=\count323
+\c@bookmark@seq@number=\count324
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/uniquecounter/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+85.
+)
+\Hy@SectionHShift=\skip64
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/lipsum/lipsum.sty
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/l3packages/l3keys2e/l3keys2e.sty
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2025-01-18 L3 programming layer (loader) 
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count325
+\l__pdf_internal_box=\box64
+))
+Package: l3keys2e 2024-08-16 LaTeX2e option processing using LaTeX3 keys
+)
+Package: lipsum 2021-09-20 v2.7 150 paragraphs of Lorem Ipsum dummy text
+\g__lipsum_par_int=\count326
+\l__lipsum_a_int=\count327
+\l__lipsum_b_int=\count328
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/lipsum/lipsum.ltd.tex))
+Package hyperref Info: Option `colorlinks' set `true' on input line 36.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/geometry/geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+)
+\Gm@cnth=\count329
+\Gm@cntv=\count330
+\c@Gm@tempcnt=\count331
+\Gm@bindingoffset=\dimen169
+\Gm@wd@mp=\dimen170
+\Gm@odd@mp=\dimen171
+\Gm@even@mp=\dimen172
+\Gm@layoutwidth=\dimen173
+\Gm@layoutheight=\dimen174
+\Gm@layouthoffset=\dimen175
+\Gm@layoutvoffset=\dimen176
+\Gm@dimlist=\toks30
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/tools/indentfirst.sty
+Package: indentfirst 2023/07/02 v1.03 Indent first paragraph (DPC)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/parskip/parskip.sty
+Package: parskip 2021-03-14 v2.0h non-zero parskip adjustments
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/newtx/newtx.sty
+Package: newtx 2025/01/06 v1.755(Michael Sharpe) latex and unicode latex suppor
+t for newtxmath and a supported text font family, or for newtxtext and an otf m
+ath package
+
+`newtx'v1.755, 2025/01/06 Integrated loading of newtxmath and a text font  for 
+all latex engines (msharpe)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/base/fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/fontaxes/fontaxes.sty
+Package: fontaxes 2020/07/21 v1.0e Font selection axes
+LaTeX Info: Redefining \upshape on input line 29.
+LaTeX Info: Redefining \itshape on input line 31.
+LaTeX Info: Redefining \slshape on input line 33.
+LaTeX Info: Redefining \swshape on input line 35.
+LaTeX Info: Redefining \scshape on input line 37.
+LaTeX Info: Redefining \sscshape on input line 39.
+LaTeX Info: Redefining \ulcshape on input line 41.
+LaTeX Info: Redefining \textsw on input line 47.
+LaTeX Info: Redefining \textssc on input line 48.
+LaTeX Info: Redefining \textulc on input line 49.
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/base/ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/carlisle/scalefnt.sty)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/xstring/xstring.sty
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/xstring/xstring.tex
+\xs_counta=\count332
+\xs_countb=\count333
+)
+Package: xstring 2023/08/22 v1.86 String manipulations (CT)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/xkeyval/xkeyval.sty
+Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/xkeyval/xkeyval.tex
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/xkeyval/xkvutils.tex
+\XKV@toks=\toks31
+\XKV@tempa@toks=\toks32
+)
+\XKV@depth=\count334
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+))
+\tx@x=\dimen177
+\tx@y=\dimen178
+\tx@tmpdima=\dimen179
+\tx@tmpdimb=\dimen180
+\tx@tmpdimC=\dimen181
+\tx@dimX=\dimen182
+\tx@dimY=\dimen183
+\tx@dimZ=\dimen184
+\tx@numrbase=\dimen185
+\tx@dnombase=\dimen186
+\tx@bartop=\dimen187
+\tx@barbot=\dimen188
+\tx@bartopex=\dimen189
+\tx@barbotex=\dimen190
+
+IV
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/newtx/newtxmath.sty
+Package: newtxmath 2024/09/22 v1.754
+
+`newtxmath' v1.754, 2024/09/22 Math macros based originally on txfonts (msharpe
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/oberdiek/centernot.sty
+Package: centernot 2016/05/16 v1.4 Centers the not symbol horizontally (HO)
+)
+\tx@cntz=\count335
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/kastrup/binhex.tex)
+\tx@Isdigit=\count336
+\tx@IsAlNum=\count337
+\tx@tA=\toks33
+\tx@tB=\toks34
+\tx@su=\read2
+
+amsthm NOT loaded
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 402.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> OT1/minntx/m/n on input line 402.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/minntx/m/n on input line 402.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/minntx/m/n --> OT1/minntx/b/n on input line 403.
+LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 410.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> OT1/qhv/m/n on input line 410.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> OT1/qhv/m/n on input line 410.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/qhv/m/n --> OT1/qhv/b/n on input line 412.
+LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 419.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> OT1/minntx/m/it on input line 419.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> OT1/minntx/m/it on input line 419.
+LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 420.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> OT1/ntxtt/m/n on input line 420.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> OT1/ntxtt/m/n on input line 420.
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 422.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> OT1/minntx/b/n on input line 422.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/minntx/b/n on input line 422.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/minntx/m/it --> OT1/minntx/b/it on input line 423.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/ntxtt/m/n --> OT1/ntxtt/b/n on input line 426.
+LaTeX Font Info:    Redeclaring symbol font `letters' on input line 534.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `normal'
+(Font)                  OML/cmm/m/it --> OML/ntxmi/m/it on input line 534.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `bold'
+(Font)                  OML/cmm/b/it --> OML/ntxmi/m/it on input line 534.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `bold'
+(Font)                  OML/ntxmi/m/it --> OML/ntxmi/b/it on input line 535.
+\symlettersA=\mathgroup4
+LaTeX Font Info:    Overwriting symbol font `lettersA' in version `bold'
+(Font)                  U/ntxmia/m/it --> U/ntxmia/b/it on input line 582.
+Now handling font encoding LMS ...
+... no UTF-8 mapping file for font encoding LMS
+LaTeX Font Info:    Redeclaring symbol font `symbols' on input line 604.
+LaTeX Font Info:    Encoding `OMS' has changed to `LMS' for symbol font
+(Font)              `symbols' in the math version `normal' on input line 604.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
+(Font)                  OMS/cmsy/m/n --> LMS/ntxsy/m/n on input line 604.
+LaTeX Font Info:    Encoding `OMS' has changed to `LMS' for symbol font
+(Font)              `symbols' in the math version `bold' on input line 604.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
+(Font)                  OMS/cmsy/b/n --> LMS/ntxsy/m/n on input line 604.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
+(Font)                  LMS/ntxsy/m/n --> LMS/ntxsy/b/n on input line 605.
+\symAMSm=\mathgroup5
+LaTeX Font Info:    Overwriting symbol font `AMSm' in version `bold'
+(Font)                  U/ntxsym/m/n --> U/ntxsym/b/n on input line 630.
+\symsymbolsC=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `symbolsC' in version `bold'
+(Font)                  U/ntxsyc/m/n --> U/ntxsyc/b/n on input line 651.
+Now handling font encoding LMX ...
+... no UTF-8 mapping file for font encoding LMX
+LaTeX Font Info:    Redeclaring symbol font `largesymbols' on input line 664.
+LaTeX Font Info:    Encoding `OMX' has changed to `LMX' for symbol font
+(Font)              `largesymbols' in the math version `normal' on input line 6
+64.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
+(Font)                  OMX/cmex/m/n --> LMX/ntxexx/m/n on input line 664.
+LaTeX Font Info:    Encoding `OMX' has changed to `LMX' for symbol font
+(Font)              `largesymbols' in the math version `bold' on input line 664
+.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
+(Font)                  OMX/cmex/m/n --> LMX/ntxexx/m/n on input line 664.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
+(Font)                  LMX/ntxexx/m/n --> LMX/ntxexx/b/n on input line 665.
+\symlargesymbolsTXA=\mathgroup7
+LaTeX Font Info:    Overwriting symbol font `largesymbolsTXA' in version `bold'
+
+(Font)                  U/ntxexa/m/n --> U/ntxexa/b/n on input line 679.
+\tx@sbptoks=\toks35
+LaTeX Font Info:    Redeclaring math delimiter \lfloor on input line 902.
+LaTeX Font Info:    Redeclaring math delimiter \rfloor on input line 903.
+LaTeX Font Info:    Redeclaring math delimiter \lceil on input line 904.
+LaTeX Font Info:    Redeclaring math delimiter \rceil on input line 905.
+LaTeX Font Info:    Redeclaring math delimiter \lbrace on input line 910.
+LaTeX Font Info:    Redeclaring math delimiter \rbrace on input line 911.
+LaTeX Font Info:    Redeclaring math delimiter \langle on input line 913.
+LaTeX Font Info:    Redeclaring math delimiter \rangle on input line 915.
+LaTeX Font Info:    Redeclaring math delimiter \arrowvert on input line 919.
+LaTeX Font Info:    Redeclaring math delimiter \vert on input line 920.
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 966.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 991.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 992.
+LaTeX Font Info:    Redeclaring math accent \vec on input line 2057.
+LaTeX Info: Redefining \Bbbk on input line 2847.
+LaTeX Info: Redefining \not on input line 2995.
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/newtx/newtxtext.sty
+Package: newtxtext 2024/04/01 v1.744(Michael Sharpe) latex and unicode latex su
+pport for TeXGyreTermesX
+
+`newtxtext' v1.744, 2024/04/01 Text macros taking advantage of TeXGyre Termes a
+nd its extensions (msharpe)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/xpatch/xpatch.sty
+Package: xpatch 2020/03/25 v0.3a Extending etoolbox patching commands
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/l3packages/xparse/xparse.sty
+Package: xparse 2024-08-16 L3 Experimental document command parser
+))
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/base/textcomp.sty
+Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
+)
+LaTeX Font Info:    Setting ntxLF sub-encoding to TS1/0 on input line 24.
+LaTeX Font Info:    Setting ntxTLF sub-encoding to TS1/0 on input line 24.
+LaTeX Font Info:    Setting ntxOsF sub-encoding to TS1/0 on input line 24.
+LaTeX Font Info:    Setting ntxTOsF sub-encoding to TS1/0 on input line 24.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/kastrup/binhex.tex)
+\ntx@tmpcnta=\count338
+\ntx@cnt=\count339
+LaTeX Info: Redefining \oldstylenums on input line 902.
+))
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/babel/babel.sty
+Package: babel 2025/02/14 v25.4 The multilingual framework for pdfLaTeX, LuaLaT
+eX and XeLaTeX
+\babel@savecnt=\count340
+\U@D=\dimen191
+\l@unhyphenated=\language90
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/babel/txtbabel.def)
+\bbl@readstream=\read3
+\bbl@dirlevel=\count341
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/babel-indonesian/bahasa.ldf
+Language: bahasa 2017/02/15 v1.0m Bahasa Indonesia support from the babel syste
+m
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/babel-indonesian/indonesian.ldf
+Language: indonesian 2017/02/15 v1.0m Bahasa Indonesia support from the babel s
+ystem
+)))
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/datetime2/datetime2.sty
+Package: datetime2 2021/03/21 v1.5.7 (NLCT) date and time formats
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/tracklang/tracklang.sty
+Package: tracklang 2025/03/04 v1.6.5 (NLCT) Track Languages
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/tracklang/tracklang.tex)
+
+Package tracklang Warning: no dialect information picked up with \LocaleForEach
+ on input line 243.
+
+))
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/biblatex/biblatex.sty
+Package: biblatex 2024/03/21 v3.20 programmable bibliographies (PK/MW)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/logreq/logreq.sty
+Package: logreq 2010/08/04 v1.0 xml request logger
+\lrq@indent=\count342
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/logreq/logreq.def
+File: logreq.def 2010/08/04 v1.0 logreq spec v1.0
+))
+\c@tabx@nest=\count343
+\c@listtotal=\count344
+\c@listcount=\count345
+\c@liststart=\count346
+\c@liststop=\count347
+\c@citecount=\count348
+\c@citetotal=\count349
+\c@multicitecount=\count350
+\c@multicitetotal=\count351
+\c@instcount=\count352
+\c@maxnames=\count353
+\c@minnames=\count354
+\c@maxitems=\count355
+\c@minitems=\count356
+\c@citecounter=\count357
+\c@maxcitecounter=\count358
+\c@savedcitecounter=\count359
+\c@uniquelist=\count360
+\c@uniquename=\count361
+\c@refsection=\count362
+\c@refsegment=\count363
+\c@maxextratitle=\count364
+\c@maxextratitleyear=\count365
+\c@maxextraname=\count366
+\c@maxextradate=\count367
+\c@maxextraalpha=\count368
+\c@abbrvpenalty=\count369
+\c@highnamepenalty=\count370
+\c@lownamepenalty=\count371
+\c@maxparens=\count372
+\c@parenlevel=\count373
+\blx@tempcnta=\count374
+\blx@tempcntb=\count375
+\blx@tempcntc=\count376
+\c@blx@maxsection=\count377
+\blx@maxsegment@0=\count378
+\blx@notetype=\count379
+\blx@parenlevel@text=\count380
+\blx@parenlevel@foot=\count381
+\blx@sectionciteorder@0=\count382
+\blx@sectionciteorderinternal@0=\count383
+\blx@entrysetcounter=\count384
+\blx@biblioinstance=\count385
+\labelnumberwidth=\skip65
+\labelalphawidth=\skip66
+\biblabelsep=\skip67
+\bibitemsep=\skip68
+\bibnamesep=\skip69
+\bibinitsep=\skip70
+\bibparsep=\skip71
+\bibhang=\skip72
+\blx@bcfin=\read4
+\blx@bcfout=\write3
+\blx@langwohyphens=\language91
+\c@mincomprange=\count386
+\c@maxcomprange=\count387
+\c@mincompwidth=\count388
+Package biblatex Info: Trying to load biblatex default data model...
+Package biblatex Info: ... file 'blx-dm.def' found.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/biblatex/blx-dm.def
+File: blx-dm.def 2024/03/21 v3.20 biblatex datamodel (PK/MW)
+)
+Package biblatex Info: Trying to load biblatex citestyle data model...
+Package biblatex Info: ... file 'ieee.dbx' not found.
+Package biblatex Info: Trying to load biblatex custom data model...
+Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
+\c@afterword=\count389
+\c@savedafterword=\count390
+\c@annotator=\count391
+\c@savedannotator=\count392
+\c@author=\count393
+\c@savedauthor=\count394
+\c@bookauthor=\count395
+\c@savedbookauthor=\count396
+\c@commentator=\count397
+\c@savedcommentator=\count398
+\c@editor=\count399
+\c@savededitor=\count400
+\c@editora=\count401
+\c@savededitora=\count402
+\c@editorb=\count403
+\c@savededitorb=\count404
+\c@editorc=\count405
+\c@savededitorc=\count406
+\c@foreword=\count407
+\c@savedforeword=\count408
+\c@holder=\count409
+\c@savedholder=\count410
+\c@introduction=\count411
+\c@savedintroduction=\count412
+\c@namea=\count413
+\c@savednamea=\count414
+\c@nameb=\count415
+\c@savednameb=\count416
+\c@namec=\count417
+\c@savednamec=\count418
+\c@translator=\count419
+\c@savedtranslator=\count420
+\c@shortauthor=\count421
+\c@savedshortauthor=\count422
+\c@shorteditor=\count423
+\c@savedshorteditor=\count424
+\c@labelname=\count425
+\c@savedlabelname=\count426
+\c@institution=\count427
+\c@savedinstitution=\count428
+\c@lista=\count429
+\c@savedlista=\count430
+\c@listb=\count431
+\c@savedlistb=\count432
+\c@listc=\count433
+\c@savedlistc=\count434
+\c@listd=\count435
+\c@savedlistd=\count436
+\c@liste=\count437
+\c@savedliste=\count438
+\c@listf=\count439
+\c@savedlistf=\count440
+\c@location=\count441
+\c@savedlocation=\count442
+\c@organization=\count443
+\c@savedorganization=\count444
+\c@origlocation=\count445
+\c@savedoriglocation=\count446
+\c@origpublisher=\count447
+\c@savedorigpublisher=\count448
+\c@publisher=\count449
+\c@savedpublisher=\count450
+\c@language=\count451
+\c@savedlanguage=\count452
+\c@origlanguage=\count453
+\c@savedoriglanguage=\count454
+\c@pageref=\count455
+\c@savedpageref=\count456
+\shorthandwidth=\skip73
+\shortjournalwidth=\skip74
+\shortserieswidth=\skip75
+\shorttitlewidth=\skip76
+\shortauthorwidth=\skip77
+\shorteditorwidth=\skip78
+\locallabelnumberwidth=\skip79
+\locallabelalphawidth=\skip80
+\localshorthandwidth=\skip81
+\localshortjournalwidth=\skip82
+\localshortserieswidth=\skip83
+\localshorttitlewidth=\skip84
+\localshortauthorwidth=\skip85
+\localshorteditorwidth=\skip86
+Package biblatex Info: Trying to load compatibility code...
+Package biblatex Info: ... file 'blx-compat.def' found.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/biblatex/blx-compat.def
+File: blx-compat.def 2024/03/21 v3.20 biblatex compatibility (PK/MW)
+)
+Package biblatex Info: Trying to load generic definitions...
+Package biblatex Info: ... file 'biblatex.def' found.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/biblatex/biblatex.def
+File: biblatex.def 2024/03/21 v3.20 biblatex compatibility (PK/MW)
+\c@textcitecount=\count457
+\c@textcitetotal=\count458
+\c@textcitemaxnames=\count459
+\c@biburlbigbreakpenalty=\count460
+\c@biburlbreakpenalty=\count461
+\c@biburlnumpenalty=\count462
+\c@biburlucpenalty=\count463
+\c@biburllcpenalty=\count464
+\biburlbigskip=\muskip19
+\biburlnumskip=\muskip20
+\biburlucskip=\muskip21
+\biburllcskip=\muskip22
+\c@smartand=\count465
+)
+Package biblatex Info: Trying to load bibliography style 'numeric'...
+Package biblatex Info: ... file 'numeric.bbx' found.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/biblatex/bbx/numeric.bbx
+File: numeric.bbx 2024/03/21 v3.20 biblatex bibliography style (PK/MW)
+Package biblatex Info: Trying to load bibliography style 'standard'...
+Package biblatex Info: ... file 'standard.bbx' found.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/biblatex/bbx/standard.bbx
+File: standard.bbx 2024/03/21 v3.20 biblatex bibliography style (PK/MW)
+\c@bbx:relatedcount=\count466
+\c@bbx:relatedtotal=\count467
+))
+Package biblatex Info: Trying to load citation style 'ieee'...
+Package biblatex Info: ... file 'ieee.cbx' found.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/biblatex-ieee/ieee.cbx
+File: ieee.cbx 2025-01-15 v1.4c biblatex citation style
+Package biblatex Info: Trying to load citation style 'numeric-verb'...
+Package biblatex Info: ... file 'numeric-verb.cbx' found.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/biblatex/cbx/numeric-verb.cbx
+File: numeric-verb.cbx 2024/03/21 v3.20 biblatex citation style (PK/MW)
+Package biblatex Info: Redefining '\cite'.
+Package biblatex Info: Redefining '\parencite'.
+Package biblatex Info: Redefining '\footcite'.
+Package biblatex Info: Redefining '\footcitetext'.
+Package biblatex Info: Redefining '\smartcite'.
+Package biblatex Info: Redefining '\textcite'.
+Package biblatex Info: Redefining '\supercite'.
+Package biblatex Info: Redefining '\parencites'.
+Package biblatex Info: Redefining '\smartcites'.
+Package biblatex Info: Redefining '\textcites'.
+))
+Package biblatex Info: Trying to load configuration file...
+Package biblatex Info: ... file 'biblatex.cfg' found.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/biblatex/biblatex.cfg
+File: biblatex.cfg 
+)
+Package biblatex Info: Input encoding 'utf8' detected.
+Package biblatex Info: Document encoding is UTF8 ....
+Package biblatex Info: ... and expl3
+(biblatex)             2025-01-18 L3 programming layer (loader) 
+(biblatex)             is new enough (at least 2020/04/06),
+(biblatex)             setting 'casechanger=expl3'.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/biblatex/blx-case-expl3.sty
+Package: blx-case-expl3 2024/03/21 v3.20 expl3 case changing code for biblatex
+))
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/titlesec/titlesec.sty
+Package: titlesec 2025/01/04 v2.17 Sectioning titles
+\ttl@box=\box65
+\beforetitleunit=\skip87
+\aftertitleunit=\skip88
+\ttl@plus=\dimen192
+\ttl@minus=\dimen193
+\ttl@toksa=\toks36
+\titlewidth=\dimen194
+\titlewidthlast=\dimen195
+\titlewidthfirst=\dimen196
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/ragged2e/ragged2e.sty
+Package: ragged2e 2023/06/22 v3.6 ragged2e Package
+\CenteringLeftskip=\skip89
+\RaggedLeftLeftskip=\skip90
+\RaggedRightLeftskip=\skip91
+\CenteringRightskip=\skip92
+\RaggedLeftRightskip=\skip93
+\RaggedRightRightskip=\skip94
+\CenteringParfillskip=\skip95
+\RaggedLeftParfillskip=\skip96
+\RaggedRightParfillskip=\skip97
+\JustifyingParfillskip=\skip98
+\CenteringParindent=\skip99
+\RaggedLeftParindent=\skip100
+\RaggedRightParindent=\skip101
+\JustifyingParindent=\skip102
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/multirow/multirow.sty
+Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
+\multirow@colwidth=\skip103
+\multirow@cntb=\count468
+\multirow@dima=\skip104
+\bigstrutjot=\dimen197
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/pgf/frontendlayer/tikz.sty
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/pgf/basiclayer/pgf.sty
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/pgf/utilities/pgfrcs.sty
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/utilities/pgfutil-common.tex
+\pgfutil@everybye=\toks37
+\pgfutil@tempdima=\dimen198
+\pgfutil@tempdimb=\dimen199
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/utilities/pgfutil-latex.def
+\pgfutil@abb=\box66
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/pgf.revision.tex)
+Package: pgfrcs 2023-01-15 v3.1.10 (3.1.10)
+))
+Package: pgf 2023-01-15 v3.1.10 (3.1.10)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/pgf/basiclayer/pgfcore.sty
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/utilities/pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks38
+\pgfkeys@temptoks=\toks39
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks40
+))
+\pgf@x=\dimen256
+\pgf@y=\dimen257
+\pgf@xa=\dimen258
+\pgf@ya=\dimen259
+\pgf@xb=\dimen260
+\pgf@yb=\dimen261
+\pgf@xc=\dimen262
+\pgf@yc=\dimen263
+\pgf@xd=\dimen264
+\pgf@yd=\dimen265
+\w@pgf@writea=\write4
+\r@pgf@reada=\read5
+\c@pgf@counta=\count469
+\c@pgf@countb=\count470
+\c@pgf@countc=\count471
+\c@pgf@countd=\count472
+\t@pgf@toka=\toks41
+\t@pgf@tokb=\toks42
+\t@pgf@tokc=\toks43
+\pgf@sys@id@count=\count473
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/systemlayer/pgf.cfg
+File: pgf.cfg 2023-01-15 v3.1.10 (3.1.10)
+)
+Driver file for pgf: pgfsys-pdftex.def
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+File: pgfsys-pdftex.def 2023-01-15 v3.1.10 (3.1.10)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def
+File: pgfsys-common-pdf.def 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfsyssoftpath@smallbuffer@items=\count474
+\pgfsyssoftpath@bigbuffer@items=\count475
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
+File: pgfsysprotocol.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+Package: pgfcore 2023-01-15 v3.1.10 (3.1.10)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/math/pgfmath.code.tex
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/math/pgfmathutil.code.tex)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/math/pgfmathparser.code.tex
+\pgfmath@dimen=\dimen266
+\pgfmath@count=\count476
+\pgfmath@box=\box67
+\pgfmath@toks=\toks44
+\pgfmath@stack@operand=\toks45
+\pgfmath@stack@operation=\toks46
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/math/pgfmathfunctions.code.tex)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/math/pgfmathfunctions.basic.code.tex)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/math/pgfmathfunctions.trigonometric.code.tex)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/math/pgfmathfunctions.random.code.tex)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/math/pgfmathfunctions.comparison.code.tex)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/math/pgfmathfunctions.base.code.tex)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/math/pgfmathfunctions.round.code.tex)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/math/pgfmathfunctions.integerarithmetics.code.tex)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/math/pgfmathcalc.code.tex)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/math/pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count477
+))
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/math/pgfint.code.tex)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex
+File: pgfcorepoints.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@picminx=\dimen267
+\pgf@picmaxx=\dimen268
+\pgf@picminy=\dimen269
+\pgf@picmaxy=\dimen270
+\pgf@pathminx=\dimen271
+\pgf@pathmaxx=\dimen272
+\pgf@pathminy=\dimen273
+\pgf@pathmaxy=\dimen274
+\pgf@xx=\dimen275
+\pgf@xy=\dimen276
+\pgf@yx=\dimen277
+\pgf@yy=\dimen278
+\pgf@zx=\dimen279
+\pgf@zy=\dimen280
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@path@lastx=\dimen281
+\pgf@path@lasty=\dimen282
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcorepathusage.code.tex
+File: pgfcorepathusage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@shorten@end@additional=\dimen283
+\pgf@shorten@start@additional=\dimen284
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex
+File: pgfcorescopes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfpic=\box68
+\pgf@hbox=\box69
+\pgf@layerbox@main=\box70
+\pgf@picture@serial@count=\count478
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgflinewidth=\dimen285
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcoretransformations.code.tex
+File: pgfcoretransformations.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@pt@x=\dimen286
+\pgf@pt@y=\dimen287
+\pgf@pt@temp=\dimen288
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.tex
+File: pgfcoreobjects.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcorepathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcorearrows.code.tex
+File: pgfcorearrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfarrowsep=\dimen289
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@max=\dimen290
+\pgf@sys@shading@range@num=\count479
+\pgf@shadingcount=\count480
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex
+File: pgfcoreexternal.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfexternal@startupbox=\box71
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex
+File: pgfcorelayers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcoretransparency.code.tex
+File: pgfcoretransparency.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.tex
+File: pgfcorepatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex
+File: pgfcorerdf.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfnodeparttextbox=\box72
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty
+Package: pgfcomp-version-0-65 2023-01-15 v3.1.10 (3.1.10)
+\pgf@nodesepstart=\dimen291
+\pgf@nodesepend=\dimen292
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/pgf/compatibility/pgfcomp-version-1-18.sty
+Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
+))
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/pgf/utilities/pgffor.sty
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/pgf/utilities/pgfkeys.sty
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/utilities/pgfkeys.code.tex))
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/pgf/math/pgfmath.sty
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/math/pgfmath.code.tex))
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/utilities/pgffor.code.tex
+Package: pgffor 2023-01-15 v3.1.10 (3.1.10)
+\pgffor@iter=\dimen293
+\pgffor@skip=\dimen294
+\pgffor@stack=\toks47
+\pgffor@toks=\toks48
+))
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
+Package: tikz 2023-01-15 v3.1.10 (3.1.10)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/libraries/pgflibraryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@plot@mark@count=\count481
+\pgfplotmarksize=\dimen295
+)
+\tikz@lastx=\dimen296
+\tikz@lasty=\dimen297
+\tikz@lastxsaved=\dimen298
+\tikz@lastysaved=\dimen299
+\tikz@lastmovetox=\dimen300
+\tikz@lastmovetoy=\dimen301
+\tikzleveldistance=\dimen302
+\tikzsiblingdistance=\dimen303
+\tikz@figbox=\box73
+\tikz@figbox@bg=\box74
+\tikz@tempbox=\box75
+\tikz@tempbox@bg=\box76
+\tikztreelevel=\count482
+\tikznumberofchildren=\count483
+\tikznumberofcurrentchild=\count484
+\tikz@fig@count=\count485
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfmatrixcurrentrow=\count486
+\pgfmatrixcurrentcolumn=\count487
+\pgf@matrix@numberofcolumns=\count488
+)
+\tikz@expandcount=\count489
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.t
+ex
+File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/setspace/setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/fancyhdr/fancyhdr.sty
+Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+
+\f@nch@headwidth=\skip105
+\f@nch@offset@elh=\skip106
+\f@nch@offset@erh=\skip107
+\f@nch@offset@olh=\skip108
+\f@nch@offset@orh=\skip109
+\f@nch@offset@elf=\skip110
+\f@nch@offset@erf=\skip111
+\f@nch@offset@olf=\skip112
+\f@nch@offset@orf=\skip113
+\f@nch@height=\skip114
+\f@nch@footalignment=\skip115
+\f@nch@widthL=\skip116
+\f@nch@widthC=\skip117
+\f@nch@widthR=\skip118
+\@temptokenb=\toks49
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/comment/comment.sty
+\CommentStream=\write5
+ Excluding comment 'comment')
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/listings/listings.sty
+\lst@mode=\count490
+\lst@gtempboxa=\box77
+\lst@token=\toks50
+\lst@length=\count491
+\lst@currlwidth=\dimen304
+\lst@column=\count492
+\lst@pos=\count493
+\lst@lostspace=\dimen305
+\lst@width=\dimen306
+\lst@newlines=\count494
+\lst@lineno=\count495
+\lst@maxwidth=\dimen307
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/listings/lstpatch.sty
+File: lstpatch.sty 2024/09/23 1.10c (Carsten Heinz)
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2024/09/23 1.10c (Carsten Heinz)
+\c@lstnumber=\count496
+\lst@skipnumbers=\count497
+\lst@framebox=\box78
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/listings/listings.cfg
+File: listings.cfg 2024/09/23 1.10c listings configuration
+))
+Package: listings 2024/09/23 1.10c (Carsten Heinz)
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/tocloft/tocloft.sty
+Package: tocloft 2017/08/31 v2.3i parameterised ToC, etc., typesetting
+Package tocloft Info: The document has chapter divisions on input line 51.
+\cftparskip=\skip119
+\cftbeforetoctitleskip=\skip120
+\cftaftertoctitleskip=\skip121
+\cftbeforepartskip=\skip122
+\cftpartnumwidth=\skip123
+\cftpartindent=\skip124
+\cftbeforechapskip=\skip125
+\cftchapindent=\skip126
+\cftchapnumwidth=\skip127
+\cftbeforesecskip=\skip128
+\cftsecindent=\skip129
+\cftsecnumwidth=\skip130
+\cftbeforesubsecskip=\skip131
+\cftsubsecindent=\skip132
+\cftsubsecnumwidth=\skip133
+\cftbeforesubsubsecskip=\skip134
+\cftsubsubsecindent=\skip135
+\cftsubsubsecnumwidth=\skip136
+\cftbeforeparaskip=\skip137
+\cftparaindent=\skip138
+\cftparanumwidth=\skip139
+\cftbeforesubparaskip=\skip140
+\cftsubparaindent=\skip141
+\cftsubparanumwidth=\skip142
+\cftbeforeloftitleskip=\skip143
+\cftafterloftitleskip=\skip144
+\cftbeforefigskip=\skip145
+\cftfigindent=\skip146
+\cftfignumwidth=\skip147
+\c@lofdepth=\count498
+\c@lotdepth=\count499
+\cftbeforelottitleskip=\skip148
+\cftafterlottitleskip=\skip149
+\cftbeforetabskip=\skip150
+\cfttabindent=\skip151
+\cfttabnumwidth=\skip152
+
+
+Package tocloft Warning: \@starttoc has already been redefined; tocloft bailing
+ out. on input line 1156.
+
+)
+\c@myequations=\count500
+\cftbeforemyequationsskip=\skip153
+\cftmyequationsindent=\skip154
+\cftmyequationsnumwidth=\skip155
+\c@equdepth=\count501
+\cftbeforeequtitleskip=\skip156
+\cftafterequtitleskip=\skip157
+\mylenf=\skip158
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2024/09/23 1.10c listings language file
+)
+Package hyperref Info: Option `colorlinks' set `true' on input line 344.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/cleveref/cleveref.sty
+Package: cleveref 2018/03/27 v0.21.4 Intelligent cross-referencing
+Package cleveref Info: `hyperref' support loaded on input line 2370.
+LaTeX Info: Redefining \cref on input line 2370.
+LaTeX Info: Redefining \Cref on input line 2370.
+LaTeX Info: Redefining \crefrange on input line 2370.
+LaTeX Info: Redefining \Crefrange on input line 2370.
+LaTeX Info: Redefining \cpageref on input line 2370.
+LaTeX Info: Redefining \Cpageref on input line 2370.
+LaTeX Info: Redefining \cpagerefrange on input line 2370.
+LaTeX Info: Redefining \Cpagerefrange on input line 2370.
+LaTeX Info: Redefining \labelcref on input line 2370.
+LaTeX Info: Redefining \labelcpageref on input line 2370.
+Package cleveref Info: `listings' support loaded on input line 3131.
+))
+LaTeX Font Info:    Trying to load font information for OT1+ntxtlf on input lin
+e 25.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/newtx/ot1ntxtlf.fd
+File: ot1ntxtlf.fd 2021/05/24 v1.0 font definition file for OT1/ntx/tlf
+)
+LaTeX Font Info:    Font shape `OT1/ntxtlf/m/n' will be
+(Font)              scaled to size 12.0pt on input line 25.
+
+
+Package biblatex Warning: 'babel/polyglossia' detected but 'csquotes' missing.
+(biblatex)                Loading 'csquotes' recommended.
+
+\@quotelevel=\count502
+\@quotereset=\count503
+(./thesis.aux)
+\openout1 = `thesis.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/ntxmi/m/it on input line 25.
+LaTeX Font Info:    Trying to load font information for OML+ntxmi on input line
+ 25.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/newtx/omlntxmi.fd
+File: omlntxmi.fd 2015/08/25 Fontinst v1.933 font definitions for OML/ntxmi.
+)
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for U/ntxexa/m/n on input line 25.
+LaTeX Font Info:    Trying to load font information for U+ntxexa on input line 
+25.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/newtx/untxexa.fd
+File: untxexa.fd 2012/04/16 Fontinst v1.933 font definitions for U/ntxexa.
+)
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for LMS/ntxsy/m/n on input line 25.
+LaTeX Font Info:    Trying to load font information for LMS+ntxsy on input line
+ 25.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/newtx/lmsntxsy.fd
+File: lmsntxsy.fd 2016/07/02 Fontinst v1.933 font definitions for LMS/ntxsy.
+)
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for LMX/ntxexx/m/n on input line 25.
+LaTeX Font Info:    Trying to load font information for LMX+ntxexx on input lin
+e 25.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/newtx/lmxntxexx.fd
+File: lmxntxexx.fd 2016/07/03 Fontinst v1.933 font definitions for LMX/ntxexx.
+)
+LaTeX Font Info:    ... okay on input line 25.
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: float package is loaded.
+Package caption Info: hyperref package is loaded.
+Package caption Info: listings package is loaded.
+Package caption Info: longtable package is loaded.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/caption/ltcaption.sty
+Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
+)
+Package caption Info: End \AtBeginDocument code.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count504
+\scratchdimen=\dimen308
+\scratchbox=\box79
+\nofMPsegments=\count505
+\nofMParguments=\count506
+\everyMPshowfont=\toks51
+\MPscratchCnt=\count507
+\MPscratchDim=\dimen309
+\MPnumerator=\count508
+\makeMPintoPDFobject=\count509
+\everyMPtoPDFconversion=\toks52
+)
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
+e
+))
+LaTeX Info: Command `\dddot' is already robust on input line 25.
+LaTeX Info: Command `\ddddot' is already robust on input line 25.
+Package hyperref Info: Link coloring ON on input line 25.
+ (./thesis.out) (./thesis.out)
+\@outlinefile=\write6
+\openout6 = `thesis.out'.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(113.81102pt, 398.3386pt, 85.35826pt)
+* v-part:(T,H,B)=(85.35826pt, 674.33032pt, 85.35826pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=398.3386pt
+* \textheight=674.33032pt
+* \oddsidemargin=41.54103pt
+* \evensidemargin=41.54103pt
+* \topmargin=-23.91173pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=35.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+\c@mv@tabular=\count510
+\c@mv@boldtabular=\count511
+Package biblatex Info: Trying to load language 'bahasa' -> 'english'...
+Package biblatex Info: ... file 'english.lbx' found.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/biblatex/lbx/english.lbx
+File: english.lbx 2024/03/21 v3.20 biblatex localization (PK/MW)
+)
+Package biblatex Info: Input encoding 'utf8' detected.
+Package biblatex Info: Automatic encoding selection.
+(biblatex)             Assuming data encoding 'utf8'.
+\openout3 = `thesis.bcf'.
+
+Package biblatex Info: Trying to load bibliographic data...
+Package biblatex Info: ... file 'thesis.bbl' found.
+ (./thesis.bbl)
+Package biblatex Info: Reference section=0 on input line 25.
+Package biblatex Info: Reference segment=0 on input line 25.
+\c@lstlisting=\count512
+
+(./chapters/cover-hard.tex
+LaTeX Font Info:    Font shape `OT1/ntxtlf/b/n' will be
+(Font)              scaled to size 16.0pt on input line 9.
+LaTeX Font Info:    Font shape `OT1/ntxtlf/m/n' will be
+(Font)              scaled to size 16.0pt on input line 13.
+LaTeX Font Info:    Font shape `OT1/ntxtlf/m/n' will be
+(Font)              scaled to size 14.4pt on input line 17.
+LaTeX Font Info:    Font shape `OT1/ntxtlf/b/n' will be
+(Font)              scaled to size 14.4pt on input line 17.
+<resources/itera-logo.png, id=183, 114.9093pt x 139.722pt>
+File: resources/itera-logo.png Graphic file (type png)
+<use resources/itera-logo.png>
+Package pdftex.def Info: resources/itera-logo.png  used on input line 24.
+(pdftex.def)             Requested size: 142.26378pt x 172.98697pt.
+LaTeX Font Info:    Font shape `OT1/ntxtlf/b/n' will be
+(Font)              scaled to size 14.0pt on input line 30.
+
+
+[1
+
+
+Non-PDF special ignored!
+<special> papersize=215mm,297mm
+
+{/nix/store/p7l95f8nshsjaq1zlsv1gjdlhqsdhkdm-texlive-combined-full-2024-final/s
+hare/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/nix/store/4axg4xwsbgmj7vcq5
+8554fvi4bpi97xb-texlive-combined-full-2024-final-texmfdist/fonts/enc/dvips/newt
+x/ntx-ot1-tlf.enc} <./resources/itera-logo.png>]) (./chapters/approval.tex
+LaTeX Font Info:    Font shape `OT1/ntxtlf/b/n' will be
+(Font)              scaled to size 12.0pt on input line 12.
+
+Underfull \hbox (badness 1117) in paragraph at lines 13--14
+[]\OT1/ntxtlf/m/n/12 Tugas Akhir Sar-ja-na de-ngan ju-dul "Ana-li-A-BC Un-tuk P
+e-me-cah-an Ma-sa-lah
+ []
+
+LaTeX Font Info:    Trying to load font information for OT1+minntx on input lin
+e 17.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/newtx/ot1minntx.fd
+File: ot1minntx.fd 2023/09/09 v1.1 font definition file for OT1/minntx
+)
+LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
+(Font)              scaled to size 12.0pt on input line 17.
+LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
+(Font)              scaled to size 8.8pt on input line 17.
+LaTeX Font Info:    Font shape `OT1/minntx/m/n' will be
+(Font)              scaled to size 6.6pt on input line 17.
+LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
+(Font)              scaled to size 12.0pt on input line 17.
+LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
+(Font)              scaled to size 8.8pt on input line 17.
+LaTeX Font Info:    Font shape `OML/ntxmi/m/it' will be
+(Font)              scaled to size 6.6pt on input line 17.
+LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
+(Font)              scaled to size 12.0pt on input line 17.
+LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
+(Font)              scaled to size 8.8pt on input line 17.
+LaTeX Font Info:    Font shape `LMS/ntxsy/m/n' will be
+(Font)              scaled to size 6.6pt on input line 17.
+LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
+(Font)              scaled to size 12.0pt on input line 17.
+LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
+(Font)              scaled to size 8.8pt on input line 17.
+LaTeX Font Info:    Font shape `LMX/ntxexx/m/n' will be
+(Font)              scaled to size 6.6pt on input line 17.
+LaTeX Font Info:    Trying to load font information for U+ntxmia on input line 
+17.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/newtx/untxmia.fd
+File: untxmia.fd 2024/04/09 Fontinst v1.933 font definitions for U/ntxmia.
+)
+LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
+(Font)              scaled to size 12.0pt on input line 17.
+LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
+(Font)              scaled to size 8.8pt on input line 17.
+LaTeX Font Info:    Font shape `U/ntxmia/m/it' will be
+(Font)              scaled to size 6.6pt on input line 17.
+LaTeX Font Info:    Trying to load font information for U+ntxsym on input line 
+17.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/newtx/untxsym.fd
+File: untxsym.fd 2023/08/16 Fontinst v1.933 font definitions for U/ntxsym.
+)
+LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
+(Font)              scaled to size 12.0pt on input line 17.
+LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
+(Font)              scaled to size 8.8pt on input line 17.
+LaTeX Font Info:    Font shape `U/ntxsym/m/n' will be
+(Font)              scaled to size 6.6pt on input line 17.
+LaTeX Font Info:    Trying to load font information for U+ntxsyc on input line 
+17.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/newtx/untxsyc.fd
+File: untxsyc.fd 2012/04/12 Fontinst v1.933 font definitions for U/ntxsyc.
+)
+LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
+(Font)              scaled to size 12.0pt on input line 17.
+LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
+(Font)              scaled to size 8.8pt on input line 17.
+LaTeX Font Info:    Font shape `U/ntxsyc/m/n' will be
+(Font)              scaled to size 6.6pt on input line 17.
+LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
+(Font)              scaled to size 12.0pt on input line 17.
+LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
+(Font)              scaled to size 8.8pt on input line 17.
+LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
+(Font)              scaled to size 6.6pt on input line 17.
+
+Overfull \vbox (11.64273pt too high) detected at line 25
+ []
+
+
+Overfull \hbox (19.99998pt too wide) in paragraph at lines 17--34
+[][] 
+ []
+
+
+Overfull \hbox (14.22635pt too wide) in paragraph at lines 39--51
+[][] 
+ []
+
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[2
+
+
+]) (./chapters/statement.tex
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[3
+
+
+]) (./chapters/publication.tex
+LaTeX Font Info:    Font shape `OT1/ntxtlf/b/it' will be
+(Font)              scaled to size 12.0pt on input line 27.
+LaTeX Font Info:    Font shape `OT1/ntxtlf/m/it' will be
+(Font)              scaled to size 12.0pt on input line 33.
+
+Underfull \hbox (badness 2012) in paragraph at lines 33--34
+[]\OT1/minntx/m/n/12 beserta per-ang-kat yang ada (ji-ka di-per-luk-an). De-nga
+n Hak Be-bas
+ []
+
+
+Underfull \hbox (badness 2245) in paragraph at lines 33--34
+\OT1/minntx/m/n/12 Ro-yal-ti No-neks-klu-sif ini In-sti-tut Tek-no-lo-gi Su-ma-
+te-ra ber-hak me-nyimp-an,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 35--36
+
+ []
+
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[4
+
+
+]) (./chapters/forewords.tex
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[5
+
+
+] Excluding 'comment' comment.) (./chapters/summary.tex
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[6
+
+
+]) (./chapters/abstract-id.tex
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[7
+
+
+]) (./chapters/abstract-en.tex
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[8
+
+
+]) (./thesis.toc
+Overfull \hbox (1.35355pt too wide) detected at line 15
+\OT1/ntxtlf/b/n/12 BAB I 
+ []
+
+
+Overfull \hbox (6.02155pt too wide) detected at line 22
+\OT1/ntxtlf/b/n/12 BAB II 
+ []
+
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[9
+
+
+]
+Overfull \hbox (10.68954pt too wide) detected at line 29
+\OT1/ntxtlf/b/n/12 BAB III 
+ []
+
+
+Overfull \hbox (10.01755pt too wide) detected at line 37
+\OT1/ntxtlf/b/n/12 BAB IV 
+ []
+
+
+Overfull \hbox (5.34955pt too wide) detected at line 42
+\OT1/ntxtlf/b/n/12 BAB V 
+ []
+
+)
+\tf@toc=\write7
+\openout7 = `thesis.toc'.
+
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[10] (./thesis.lot)
+\tf@lot=\write8
+\openout8 = `thesis.lot'.
+
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[11
+
+] (./thesis.lof)
+\tf@lof=\write9
+\openout9 = `thesis.lof'.
+
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[12
+
+] (./thesis.equ)
+\tf@equ=\write10
+\openout10 = `thesis.equ'.
+
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[13
+
+] (./thesis.lol)
+\tf@lol=\write11
+\openout11 = `thesis.lol'.
+
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[14
+
+] (./chapters/chapter-1.tex
+BAB I.
+
+
+[1
+
+]
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[2]) (./chapters/chapter-2.tex
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[3]
+BAB II.
+LaTeX Font Info:    Font shape `OT1/ntxtlf/m/n' will be
+(Font)              scaled to size 10.0pt on input line 8.
+
+Underfull \hbox (badness 10000) in paragraph at lines 11--12
+[]|\OT1/ntxtlf/b/n/12 Penulis [Ta-hun]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 19--20
+[]|\OT1/ntxtlf/b/n/12 Penulis [Ta-hun]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 29--29
+[]|\OT1/minntx/m/n/12 Weibo Wang,
+ []
+
+
+Underfull \hbox (badness 3354) in paragraph at lines 29--29
+\OT1/minntx/m/n/12 Zong-kai Wei, Jin
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 29--29
+\OT1/minntx/m/n/12 Yong-kang Zheng
+ []
+
+
+Underfull \hbox (badness 3428) in paragraph at lines 29--29
+\OT1/minntx/m/n/12 ba-sed on si-ngu-lar
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 31--31
+[]|\OT1/minntx/m/n/12 Riza Agung
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 31--31
+\OT1/minntx/m/n/12 Fir-man-syah,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 31--31
+\OT1/minntx/m/n/12 Yu-li-yan-to Agung
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 31--31
+\OT1/minntx/m/n/12 Pra-bo-wo, Ti-ti-ek
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 33--33
+[]|\OT1/minntx/m/n/12 [2023]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 33--33
+\OT1/minntx/m/n/12 [Im-ple-men-ta-tion
+ []
+
+
+Underfull \hbox (badness 1259) in paragraph at lines 33--33
+\OT1/minntx/m/n/12 ne-u-ral ne-twork for
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 33--33
+\OT1/minntx/m/n/12 photoplethys-
+ []
+
+[4
+
+]
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[5]
+<figure/zeta.png, id=355, 1027.84pt x 881.2925pt>
+File: figure/zeta.png Graphic file (type png)
+<use figure/zeta.png>
+Package pdftex.def Info: figure/zeta.png  used on input line 51.
+(pdftex.def)             Requested size: 239.00558pt x 204.92528pt.
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[6 <./figure/zeta.png>]
+<figure/Logo_ITERA.png, id=362, 1606.0pt x 1606.0pt>
+File: figure/Logo_ITERA.png Graphic file (type png)
+<use figure/Logo_ITERA.png>
+Package pdftex.def Info: figure/Logo_ITERA.png  used on input line 62.
+(pdftex.def)             Requested size: 278.83578pt x 278.8242pt.
+) (./chapters/chapter-3.tex
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[7 <./figure/Logo_ITERA.png>]
+BAB III.
+<figure/samplephoto.jpg, id=377, 85.2786pt x 113.7048pt>
+File: figure/samplephoto.jpg Graphic file (type jpg)
+<use figure/samplephoto.jpg>
+Package pdftex.def Info: figure/samplephoto.jpg  used on input line 9.
+(pdftex.def)             Requested size: 318.67209pt x 425.0369pt.
+
+
+[8
+
+ <./figure/samplephoto.jpg>]
+Underfull \hbox (badness 1603) in paragraph at lines 25--25
+[]\OT1/minntx/m/n/12 Dalam mem-bu-at pe-ngu-kur-an fre-ku-en-si de-nyut na-di n
+on-kontak da-lam
+ []
+
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[9]
+LaTeX Font Info:    Font shape `OT1/ntxtlf/m/it' will be
+(Font)              scaled to size 10.0pt on input line 44.
+) (./chapters/chapter-4.tex
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[10]
+BAB IV.
+
+
+[11
+
+]
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
+nput line 12.
+LaTeX Font Info:    Trying to load font information for OT1+ntxtt on input line
+ 12.
+
+(/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-t
+exmfdist/tex/latex/newtx/ot1ntxtt.fd
+File: ot1ntxtt.fd 2012/04/20 v3.1
+)
+LaTeX Font Info:    Font shape `OT1/ntxtt/m/n' will be
+(Font)              scaled to size 12.0pt on input line 12.
+LaTeX Font Info:    Font shape `OT1/ntxtt/m/n' will be
+(Font)              scaled to size 8.0pt on input line 12.
+LaTeX Font Info:    Font shape `OT1/ntxtt/b/n' will be
+(Font)              scaled to size 8.0pt on input line 14.
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[12]) (./chapters/chapter-5.tex
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[13]
+BAB V.
+)
+
+[14
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 149--149
+[]\OT1/minntx/m/n/12 Ivanny Ka-sen-da, Sylvi-ah Ma-run-duh, and Her-li-na Wu-ng
+o-uw.
+ []
+
+
+
+[15
+
+] (./chapters/appendix.tex)
+
+Package caption Warning: Unused \captionsetup[equation] on input line 105.
+See the caption package documentation for explanation.
+
+
+
+[16
+
+] (./thesis.aux)
+ ***********
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2020/03/25>
+ ***********
+Package rerunfilecheck Info: File `thesis.out' has not changed.
+(rerunfilecheck)             Checksum: A7920E642C2797148413066948191558;5724.
+Package logreq Info: Writing requests to 'thesis.run.xml'.
+\openout1 = `thesis.run.xml'.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 42948 strings out of 473201
+ 826902 string characters out of 5689025
+ 1789733 words of memory out of 5000000
+ 65382 multiletter control sequences out of 15000+600000
+ 594071 words of font info for 104 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 93i,16n,96p,1195b,2246s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final
+-texmfdist/fonts/type1/public/newtx/NewTXMI.pfb></nix/store/4axg4xwsbgmj7vcq585
+54fvi4bpi97xb-texlive-combined-full-2024-final-texmfdist/fonts/type1/public/txf
+onts/txbtt.pfb></nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-fu
+ll-2024-final-texmfdist/fonts/type1/public/newtx/txexs.pfb></nix/store/4axg4xws
+bgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-texmfdist/fonts/type1
+/public/newtx/txmiaX.pfb></nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-c
+ombined-full-2024-final-texmfdist/fonts/type1/public/newtx/txsys.pfb></nix/stor
+e/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-texmfdist/f
+onts/type1/public/txfonts/txtt.pfb></nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb
+-texlive-combined-full-2024-final-texmfdist/fonts/type1/public/newtx/ztmb.pfb><
+/nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-final-te
+xmfdist/fonts/type1/public/newtx/ztmbi.pfb></nix/store/4axg4xwsbgmj7vcq58554fvi
+4bpi97xb-texlive-combined-full-2024-final-texmfdist/fonts/type1/public/newtx/zt
+mr.pfb></nix/store/4axg4xwsbgmj7vcq58554fvi4bpi97xb-texlive-combined-full-2024-
+final-texmfdist/fonts/type1/public/newtx/ztmri.pfb>
+Output written on thesis.pdf (30 pages, 945007 bytes).
+PDF statistics:
+ 534 PDF objects out of 1000 (max. 8388607)
+ 470 compressed objects within 5 object streams
+ 140 named destinations out of 1000 (max. 500000)
+ 385 words of extra memory for PDF output out of 10000 (max. 10000000)
+
